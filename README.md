@@ -26,14 +26,14 @@ A multi-agent legal analysis skill for [Claude Code](https://claude.ai/code). In
 
 ## Installation
 
-Copy the `harvey/` directory into your Claude Code skills folder:
+Copy the `weybre-skill/` directory into your Claude Code skills folder:
 
 ```bash
 # Clone
 git clone https://github.com/HibbaanSiddiqui/weybre-skil.git
 
 # Copy to Claude Code skills
-cp -r weybre-skil ~/.claude/skills/harvey
+cp -r weybre-skil ~/.claude/skills/weybre-skill
 ```
 
 Or symlink it:
