@@ -1,4 +1,4 @@
-# Employment & IP Law Reference — Harvey Specterbot
+# Employment & IP Law Reference — Weybre AI
 
 Comprehensive employment and intellectual property law knowledge base for the Employment/IP Specialist agent.
 

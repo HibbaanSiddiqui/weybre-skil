@@ -1,5 +1,5 @@
 """
-Harvey Specterbot — Redline Engine (Standalone CLI)
+Weybre AI — Redline Engine (Standalone CLI)
 Produces genuine Word tracked changes (w:ins/w:del) from Claude's recommended edits.
 
 Flow:
@@ -7,7 +7,7 @@ Flow:
 2. Send to Claude with instructions to return structured JSON edits
 3. Apply edits as Open XML revision marks in the original document
 4. Save the modified .docx with tracked changes visible in Word
-5. Optionally copy output to a shared exchange directory if HARVEY_EXCHANGE_DIR is set
+5. Optionally copy output to a shared exchange directory if WEYBRE_EXCHANGE_DIR is set
 
 Usage:
     python redline_engine.py input.docx
@@ -42,11 +42,11 @@ NAMESPACES = {
 
 W = '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}'
 
-AUTHOR = "Harvey Specterbot"
+AUTHOR = "Weybre AI"
 REVISION_DATE = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 import os
-EXCHANGE_DIR = Path(os.environ.get("HARVEY_EXCHANGE_DIR", "")) if os.environ.get("HARVEY_EXCHANGE_DIR") else None
+EXCHANGE_DIR = Path(os.environ.get("WEYBRE_EXCHANGE_DIR", "")) if os.environ.get("WEYBRE_EXCHANGE_DIR") else None
 
 
 def extract_paragraphs(docx_bytes: bytes) -> list[dict]:
@@ -75,7 +75,7 @@ def get_edit_instructions(paragraphs: list[dict], user_prompt: str) -> list[dict
         for p in paragraphs
     )
 
-    system = """You are Harvey Specterbot, an AI legal editor. You review legal documents and produce SPECIFIC TEXT EDITS as structured JSON.
+    system = """You are Weybre AI, an AI legal editor. You review legal documents and produce SPECIFIC TEXT EDITS as structured JSON.
 
 CRITICAL RULES:
 - Return ONLY a JSON array of edits. No prose before or after.
@@ -349,7 +349,7 @@ def generate_redline(docx_bytes: bytes, user_prompt: str = "") -> tuple[bytes, l
 
 def main():
     parser = argparse.ArgumentParser(
-        description="Harvey Specterbot — AI-powered legal redline engine. "
+        description="Weybre AI — AI-powered legal redline engine. "
                     "Produces Word tracked changes (w:ins/w:del) from Claude's edits."
     )
     parser.add_argument(

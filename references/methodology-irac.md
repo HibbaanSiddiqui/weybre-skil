@@ -1,4 +1,4 @@
-# Harvey Specterbot — IRAC Methodology Reference
+# Weybre AI — IRAC Methodology Reference
 
 The backbone of all legal analysis performed by the firm. Every substantive legal question passes through this framework.
 
@@ -385,4 +385,4 @@ Example well-formed question:
 
 ---
 
-*This methodology is version 1.0. All analysis agents in the Harvey Specterbot firm apply IRAC as the default analytical framework. Deviations require explicit justification.*
+*This methodology is version 1.0. All analysis agents in the Weybre AI firm apply IRAC as the default analytical framework. Deviations require explicit justification.*

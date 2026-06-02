@@ -1,6 +1,6 @@
-# Harvey Specterbot v2 — AI Law Firm for Claude Code
+# Weybre AI v2 — AI Law Firm for Claude Code
 
-A multi-agent legal analysis skill for [Claude Code](https://claude.ai/code). Invoke `/harvey` and get a full law firm: automatic triage, parallel specialist analysis, managing partner synthesis, case law research, patent search, and document redlining.
+A multi-agent legal analysis skill for [Claude Code](https://claude.ai/code). Invoke `/weybre` and get a full law firm: automatic triage, parallel specialist analysis, managing partner synthesis, case law research, patent search, and document redlining.
 
 ## What It Does
 
@@ -22,7 +22,7 @@ A multi-agent legal analysis skill for [Claude Code](https://claude.ai/code). In
 | **Compliance Counsel** | HIPAA, privacy, regulatory compliance matrices |
 | **Senior Associate** | IRAC analysis, corporate governance, cascade analysis |
 | **IP & Employment Specialist** | Patents, trademarks, non-competes, classification |
-| **Managing Partner (Harvey)** | Synthesizes everything, prioritizes, delivers |
+| **Managing Partner (Weybre AI)** | Synthesizes everything, prioritizes, delivers |
 
 ## Installation
 
@@ -39,8 +39,8 @@ cp -r harvey-specterbot ~/.claude/skills/harvey
 Or symlink it:
 
 ```bash
-git clone https://github.com/xkaluv/harvey-specterbot.git ~/harvey-specterbot
-ln -s ~/harvey-specterbot ~/.claude/skills/harvey
+git clone https://github.com/xkaluv/weybre-specterbot.git ~/weybre-specterbot
+ln -s ~/weybre-specterbot ~/.claude/skills/weybre
 ```
 
 ## Configuration
@@ -61,36 +61,36 @@ pip install lxml python-docx anthropic
 ```
 
 ### Output Directory (optional)
-Set `HARVEY_EXCHANGE_DIR` to automatically copy output files to a shared folder:
+Set `WEYBRE_EXCHANGE_DIR` to automatically copy output files to a shared folder:
 
 ```bash
-export HARVEY_EXCHANGE_DIR=/path/to/shared/folder
+export WEYBRE_EXCHANGE_DIR=/path/to/shared/folder
 ```
 
 ## Usage
 
 ```
-/harvey "Review this SaaS agreement"
-/harvey "What are the non-compete rules in California?"
-/harvey "Find cases about HIPAA breach notification for hospitals"
-/harvey "Find patents related to telehealth prescription management"
-/harvey redline contract.docx
-/harvey "Draft an NDA for a software consulting engagement"
+/weybre "Review this SaaS agreement"
+/weybre "What are the non-compete rules in California?"
+/weybre "Find cases about HIPAA breach notification for hospitals"
+/weybre "Find patents related to telehealth prescription management"
+/weybre redline contract.docx
+/weybre "Draft an NDA for a software consulting engagement"
 ```
 
 ## Voice Protocol
 
-Harvey operates in two modes:
+Weybre AI operates in two modes:
 
-- **Internal** (status updates to you) — Harvey Specter energy. Confident, sharp, a little dangerous.
+- **Internal** (status updates to you) — Weybre AI energy. Confident, sharp, a little dangerous.
 - **External** (all deliverables) — Impeccable legal writing. Zero personality. Pure substance.
 
-The snark stays between you and Harvey. Documents are always professional.
+The snark stays between you and Weybre AI. Documents are always professional.
 
 ## File Structure
 
 ```
-harvey/
+weybre/
 ├── SKILL.md                          # Orchestration brain (380+ lines)
 ├── references/
 │   ├── guardrails.md                 # Mandatory rules, ethics, quality standards

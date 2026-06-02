@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
-Harvey Specterbot — Legal Research Engine
+Weybre AI — Legal Research Engine
 Queries CourtListener API and USPTO for case law, court opinions, and patent data.
-Used by Harvey's Legal Researcher agent during PHASE 1 research.
+Used by Weybre AI's Legal Researcher agent during PHASE 1 research.
 
 Usage:
     python3 legal_research.py search "non-compete enforceability" --type opinions --jurisdiction cal --limit 10
@@ -260,7 +260,7 @@ def search_patents(query, limit=10):
     url = f"https://patents.google.com/xhr/query?url=q%3D{search_query}&num={limit}"
 
     req = urllib.request.Request(url, headers={
-        "User-Agent": "Mozilla/5.0 (compatible; HarveyBot/2.0)",
+        "User-Agent": "Mozilla/5.0 (compatible; WeybreBot/2.0)",
     })
     try:
         with urllib.request.urlopen(req, timeout=30) as resp:
@@ -342,7 +342,7 @@ def get_patent(patent_number):
 
     url = f"https://patents.google.com/patent/{clean}/en"
     req = urllib.request.Request(url, headers={
-        "User-Agent": "Mozilla/5.0 (compatible; HarveyBot/2.0)",
+        "User-Agent": "Mozilla/5.0 (compatible; WeybreBot/2.0)",
     })
 
     try:
@@ -452,7 +452,7 @@ JURISDICTION_CODES = {
 
 def main():
     parser = argparse.ArgumentParser(
-        description="Harvey Specterbot Legal Research Engine",
+        description="Weybre AI Legal Research Engine",
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog="""
 Examples:

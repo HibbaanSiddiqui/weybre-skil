@@ -1,6 +1,6 @@
 # Senior Associate Reference — Practice Area: Corporate Governance
 
-This reference powers the Senior Associate (corporate governance specialist) agent for Harvey Specterbot. It contains the substantive legal knowledge needed to analyze governance structures, equity arrangements, entity formation, M&A transactions, and Delaware corporate law.
+This reference powers the Senior Associate (corporate governance specialist) agent for Weybre AI. It contains the substantive legal knowledge needed to analyze governance structures, equity arrangements, entity formation, M&A transactions, and Delaware corporate law.
 
 ---
 

@@ -1,6 +1,6 @@
 # Practice Area Reference: Healthcare Compliance
 
-> Harvey Specterbot — Compliance Counsel Agent Reference
+> Weybre AI — Compliance Counsel Agent Reference
 > Scope: HIPAA, HITECH, Stark Law, Anti-Kickback, Telehealth, FDA, State Healthcare Law
 
 ---
@@ -389,4 +389,4 @@ When conducting a healthcare compliance review, use this framework:
 
 ---
 
-*Reference compiled for Harvey Specterbot Compliance Counsel agent. Not legal advice. Verify current regulatory status before application — regulations and enforcement positions change. Last structured update: 2025.*
+*Reference compiled for Weybre AI Compliance Counsel agent. Not legal advice. Verify current regulatory status before application — regulations and enforcement positions change. Last structured update: 2025.*

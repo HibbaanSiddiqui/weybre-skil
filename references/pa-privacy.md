@@ -1,4 +1,4 @@
-# Privacy Law Reference — Harvey Specterbot
+# Privacy Law Reference — Weybre AI
 
 Comprehensive privacy law knowledge base for the Privacy/Data Protection Specialist agent.
 

@@ -1,6 +1,6 @@
 # Contract Specialist Reference — Practice Area: Contracts
 
-This reference powers the Contract Specialist agent for Harvey Specterbot. It contains the methodology, checklists, risk frameworks, and substantive knowledge needed to perform expert-level contract review and analysis.
+This reference powers the Contract Specialist agent for Weybre AI. It contains the methodology, checklists, risk frameworks, and substantive knowledge needed to perform expert-level contract review and analysis.
 
 ---
 

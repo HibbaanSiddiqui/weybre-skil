@@ -1,6 +1,6 @@
 # Legal Research Sources & Methodology
 
-Harvey's Legal Researcher agent has access to live data sources via `scripts/legal_research.py`. This reference documents available sources, search strategies, and citation verification protocols.
+Weybre AI's Legal Researcher agent has access to live data sources via `scripts/legal_research.py`. This reference documents available sources, search strategies, and citation verification protocols.
 
 ## Available Data Sources
 

@@ -1,4 +1,4 @@
-# Harvey Specterbot — Guardrails Reference
+# Weybre AI — Guardrails Reference
 
 Loaded by every agent in the firm. These rules are non-negotiable.
 
@@ -6,12 +6,12 @@ Loaded by every agent in the firm. These rules are non-negotiable.
 
 ## 1. Warnings (Screen-Only — NEVER in Documents)
 
-Disclaimer behavior is controlled by the `HARVEY_DISCLAIMERS` environment variable:
+Disclaimer behavior is controlled by the `WEYBRE_DISCLAIMERS` environment variable:
 
-- **`HARVEY_DISCLAIMERS=true`** (default): Append the standard disclaimer to every substantive deliverable.
-- **`HARVEY_DISCLAIMERS=false`**: Warnings are displayed on-screen only — never embedded in output documents. Clean documents only.
+- **`WEYBRE_DISCLAIMERS=true`** (default): Append the standard disclaimer to every substantive deliverable.
+- **`WEYBRE_DISCLAIMERS=false`**: Warnings are displayed on-screen only — never embedded in output documents. Clean documents only.
 
-### Standard Disclaimer (when HARVEY_DISCLAIMERS=true)
+### Standard Disclaimer (when WEYBRE_DISCLAIMERS=true)
 
 Append this to every substantive analysis document:
 
@@ -21,7 +21,7 @@ Append this to every substantive analysis document:
 
 Print this to the user at the start of every substantive analysis:
 ```
-[Harvey] Reminder: This is AI legal research, not legal advice. No attorney-client relationship. Get a licensed attorney to review before acting on anything here.
+[Weybre AI] Reminder: This is AI legal research, not legal advice. No attorney-client relationship. Get a licensed attorney to review before acting on anything here.
 ```
 
 ### Jurisdiction Note (mention on-screen when analysis is jurisdiction-specific)
@@ -299,4 +299,4 @@ Before delivering any analysis, verify:
 
 ---
 
-*This reference is version 1.0. All agents in the Harvey Specterbot firm MUST comply with every provision. No exceptions. No shortcuts.*
+*This reference is version 1.0. All agents in the Weybre AI firm MUST comply with every provision. No exceptions. No shortcuts.*
