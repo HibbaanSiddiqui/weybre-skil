@@ -30,17 +30,17 @@ Copy the `harvey/` directory into your Claude Code skills folder:
 
 ```bash
 # Clone
-git clone https://github.com/xkaluv/harvey-specterbot.git
+git clone https://github.com/HibbaanSiddiqui/weybre-skil.git
 
 # Copy to Claude Code skills
-cp -r harvey-specterbot ~/.claude/skills/harvey
+cp -r weybre-skil ~/.claude/skills/harvey
 ```
 
 Or symlink it:
 
 ```bash
-git clone https://github.com/xkaluv/weybre-specterbot.git ~/weybre-specterbot
-ln -s ~/weybre-specterbot ~/.claude/skills/weybre
+git clone https://github.com/HibbaanSiddiqui/weybre-skil.git ~/weybre-skil
+ln -s ~/weybre-skil ~/.claude/skills/weybre
 ```
 
 ## Configuration
